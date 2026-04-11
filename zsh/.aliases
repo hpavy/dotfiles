@@ -1,0 +1,42 @@
+# Navigation rapide
+alias docs="cd ~/Documents"
+alias desk="cd ~/Desktop"
+alias down="cd ~/Downloads"
+alias c="code" 
+alias v="code ."
+
+# Vital beats
+alias vb="cd ~/Documents/vital_beats"
+alias calliope="cd ~/Documents/vital_beats/calliope"
+alias marcel="cd ~/Documents/vital_beats/marcel"
+
+# MVA
+alias mva="cd ~/Documents/mva"
+alias graphs="cd ~/Documents/mva/graphs"
+alias rl="cd ~/Documents/mva/reinforcement_learning"
+alias gm="cd ~/Documents/mva/generative_models"
+alias pnp="cd ~/Documents/mva/generative_models/project/pnp_denoising_diffusion"
+
+# Mines 
+alias mines="cd ~/Documents/mines_3a"
+alias ec="cd ~/Documents/mines_3a/evaluation_couts"
+alias ao="cd ~/Documents/mines_3a/info/architecture_ordinateurs"
+alias minfo="cd ~/Documents/mines_3a/info"
+alias snake="cd ~/Documents/mines_3a/info/rust/snake_v0"
+alias ge="cd ~/Documents/mines_3a/gouvernance_entreprise"
+alias compta="cd ~/Documents/mines_3a/compta"
+
+# Perso
+alias reves="cd ~/Documents/perso/reves"
+
+# Raccourcis Git
+alias gs="git status"
+alias gp="git pull"
+
+# Racccourcis Poetry
+alias pi="pixi install"
+alias pl="pixi lock"
+alias pinit="pixi init"
+
+# Raccourcis backup
+alias backup='rsync -av --delete --exclude-from="$HOME/.backup_ignore" ~/Documents/ /Volumes/pavy_dd/save_mac/'
