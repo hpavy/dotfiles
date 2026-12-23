@@ -1,12 +1,12 @@
-# macOS dotfiles
+# Dotfiles
 
-My personal macOS configuration, managed with [GNU Stow](https://www.gnu.org/software/stow/). Stow creates symlinks from my home directory to this checkout.
+My personal configuration, managed with [GNU Stow](https://www.gnu.org/software/stow/). Stow creates symlinks from my home directory to this checkout.
 
 For an agent-assisted setup, ask your agent to read [AGENTS.md](AGENTS.md) and set up the laptop. It covers dependencies, backups, verification and rollback.
 
 ## Installation
 
-Install Stow with `brew install stow`. The commands below assume the repository is at `~/dotfiles`.
+Install GNU Stow with your package manager. The commands below assume `~/dotfiles` and were tested on macOS. On Linux, check application paths and shortcuts before linking, especially VS Code’s `Library/Application Support/Code/User` path.
 
 Preview each Stow command with `-n -v` before running it. If a file conflicts, back it up and compare it with the repository version before replacing it. Don't use `--adopt`.
 

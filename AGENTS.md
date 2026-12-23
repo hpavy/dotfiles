@@ -1,4 +1,4 @@
-# Hugo’s macOS dotfiles
+# Hugo’s dotfiles
 
 When asked to set up a laptop, do the installation, wiring and checks below. Reading this file alone is not permission to change a machine. For a config edit, work only on the requested behavior.
 
@@ -20,7 +20,7 @@ Stage only intended paths. Review `git diff --cached` and scan the staged snapsh
 
 ### 1. Inspect before changing anything
 
-- Confirm macOS, the checkout path, `git status --short` and whether this is a personal or managed work laptop. Ask if unclear. Don't discard existing edits, move the checkout or assume a clean home directory.
+- Detect the OS and check application paths, shortcuts and available tools before linking. Adapt only what the current machine needs; don't create separate platform trees. Confirm the checkout path, `git status --short` and whether this is a personal or managed work laptop. Ask if unclear. Don't discard existing edits, move the checkout or assume a clean home directory.
 - Read `README.md`. Inspect the package trees, existing destinations **and their parent symlinks**. Use the actual checkout path and explicit `-t "$HOME"` for home packages if not cloned at `~/dotfiles`. Keep the second Pi target at `~/.pi/agent`.
 - Check Git, GNU Stow, Neovim, VS Code (`code`), Node/npm, Pi (`pi`), Herdr (`hc`, `herdr-app`), and Volta if using the Node setup in `shell/.zshenv`. Check `~/.local/bin` is on PATH in the shell Herdr launches. Don't assume `.zshenv` configures Bash.
 - Reuse installed tools. Install missing prerequisites through approved sources, using Homebrew where available. Verify the current official distribution before installing Pi or Herdr; on work machines prefer managed versions. Don't override device policies or change login shell, global identity or signing settings. Ask before privileged changes.
