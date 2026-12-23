@@ -1,0 +1,80 @@
+{
+	"window.commandCenter":                         false,
+	"workbench.layoutControl.enabled":              false,
+	"workbench.browser.showInTitleBar":             false,
+	"workbench.activityBar.location":               "bottom",
+	"workbench.colorTheme":                         "GitHub Dark Default",
+	"workbench.secondarySideBar.defaultVisibility": "hidden",
+	"workbench.statusBar.visible":                  true,
+	"editor.minimap.enabled":                       false,
+	"workbench.startupEditor":                      "none",
+	"extensions.experimental.affinity": {
+		"asvetliakov.vscode-neovim": 1,
+	},
+	"workbench.editor.showTabs": "none", // Removes the tab bar entirely
+	"editor.lineNumbers":        "on",
+	"editor.glyphMargin":        true, // Removes the margin used for debug breakpoints
+	"editor.folding":            false, // Removes the [+] and [-] icons next to the numbers
+	"workbench.colorCustomizations": {
+		"editorLineNumber.foreground":       "#555555", // Makes numbers subtle
+		"editorLineNumber.activeForeground": "#ffffff", // Makes current line pop
+	},
+	"workbench.editor.editorActionsLocation": "hidden",
+	"workbench.sideBar.location":             "right",
+	"claudeCode.preferredLocation":           "panel",
+	"remote.autoForwardPortsSource":          "hybrid",
+	"files.autoSave":                         "afterDelay",
+	"git.autofetch":                          true,
+	"chat.disableAIFeatures":                 true,
+	"explorer.confirmDragAndDrop":            false,
+	"breadcrumbs.filePath":                   "last", // Only shows the filename, not the 10 folders before it.
+	"breadcrumbs.icons":                      false,
+	"terminal.integrated.profiles.osx": {
+		"bash": {
+			"path": "/opt/homebrew/bin/bash",
+			"args": [
+				"-l",
+			],
+		},
+		"zsh": {
+			"path": "zsh",
+			"args": [
+				"-l",
+			],
+		},
+		"fish": {
+			"path": "fish",
+			"args": [
+				"-l",
+			],
+		},
+		"tmux": {
+			"path": "tmux",
+			"icon": "terminal-tmux",
+		},
+		"pwsh": {
+			"path": "pwsh",
+			"icon": "terminal-powershell",
+		},
+	},
+	"terminal.integrated.defaultProfile.osx": "bash", // Removes the colorful icons to make it monochrome.
+	"dev.containers.defaultExtensions": [
+		"ms-python.python",
+		"anyscalecompute.ray-distributed-debugger",
+		"ms-toolsai.jupyter",
+	],
+	"security.promptForRemoteFileProtocolHandling": false,
+	"debug.openDebug": "neverOpen",
+	"terminal.integrated.enableMultiLinePasteWarning": "never",
+	"githubPullRequests.remotes": [
+		"origin",
+		"upstream",
+		"",
+		"",
+		""
+	],
+	"markdown.preview.doubleClickToSwitchToEditor": true,
+	"workbench.editorAssociations": {
+		"*.md": "vscode.markdown.preview.editor",
+	},
+}

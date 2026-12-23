@@ -87,3 +87,16 @@ keymap("n", "<leader>gt", "<cmd>call VSCodeNotify('workbench.view.extension.test
 
 -- Lancer le fichier Python dans le terminal actif
 keymap("n", "<leader>rp", "<cmd>call VSCodeNotify('python.execInTerminal')<cr>", opts)
+
+-- Center cursor after half-page scrolls
+keymap("n", "<C-d>", "<C-d>zz")
+keymap("n", "<C-u>", "<C-u>zz")
+
+-- Center cursor after searching
+keymap("n", "n", "nzzzv")
+keymap("n", "N", "Nzzzv")
+
+
+-- Delete without overwriting clipboard
+keymap({'n', 'v'}, 'd', '"_d', { noremap = true })
+keymap('n', 'dd', '"_dd', { noremap = true })

@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+: "${HC_TERMINAL_ID:?herdr-helper must run inside the parent Herdr terminal}"
+if [ "$#" -ne 2 ] || [ -z "$2" ]; then
+  printf 'Usage: herdr-helper short-name "self-contained task"\n' >&2
+  exit 2
+fi
+
+parent=$HC_TERMINAL_ID
+instructions="You are a background helper for Herdr terminal $parent. Do the assigned task yourself; do not delegate it again. Report the actual result or blocker to the parent with hc send $parent, passing your report as one quoted argument. Include counts, denominators and artifact paths when relevant. Send questions and approval requests only to the parent using hc send; never prompt the user directly or open an interactive questionnaire. The parent decides when to close you. Do not send progress messages unless required for a job launch or the parent needs to act."
+exec hc run --bg --parent "$parent" --name "$1" --cwd "$PWD" -- "$(command -v pi)" --append-system-prompt "$instructions" "$2"

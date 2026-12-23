@@ -1,0 +1,58 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "ctrl+j",
+        "command": "list.focusDown",
+        "when": "listFocus || inQuickOpen"
+    },
+    {
+        "key": "ctrl+k",
+        "command": "list.focusUp",
+        "when": "listFocus || inQuickOpen"
+    },
+    {
+        "key": "ctrl+j",
+        "command": "workbench.action.quickOpenSelectNext",
+        "when": "inQuickOpen"
+    },
+    {
+        "key": "ctrl+k",
+        "command": "workbench.action.quickOpenSelectPrevious",
+        "when": "inQuickOpen"
+    },
+    {
+        "key": "f5",
+        "command": "jupyter.debugcurrentfile",
+        "when": "editorTextFocus && editorLangId == 'python'"
+    },
+    {
+        "key": "cmd+i",
+        "command": "-inlineChat.start"
+    },
+    {
+        "key": "ctrl+i",
+        "command": "-inlineChat.start"
+    },
+    {
+        "key": "cmd+i",
+        "command": "workbench.action.toggleAuxiliaryBar"
+    },
+    {
+        "key": "ctrl+i",
+        "command": "workbench.action.toggleAuxiliaryBar"
+    },
+    {
+        "key": "cmd+b",
+        "command": "-markdown.extension.editing.toggleBold"
+    },
+    {
+        "key": "cmd+shift+v",
+        "command": "mdPreviewVim.openPreview",
+        "when": "editorFocus && editorLangId == 'markdown' && !notebookEditorFocused"
+    },
+    {
+        "key": "cmd+k v",
+        "command": "mdPreviewVim.openPreviewToSide",
+        "when": "editorFocus && editorLangId == 'markdown' && !notebookEditorFocused"
+    },
+]

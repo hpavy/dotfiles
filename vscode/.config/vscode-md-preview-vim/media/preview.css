@@ -1,0 +1,13 @@
+.mdpv-hint {
+  position: absolute;
+  z-index: 2147483647;
+  padding: 0 3px;
+  font: bold 11px/1.4 var(--vscode-editor-font-family, monospace);
+  text-transform: uppercase;
+  color: #302505;
+  background: linear-gradient(#fff785, #ffc542);
+  border: 1px solid #c38a22;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}

@@ -1,5 +1,7 @@
+vim.opt.clipboard = "unnamedplus"
+
 if vim.g.vscode then
-  -- VSCode Neovim
-  require "user.vscode_keymaps"
-  -- Ordinary Neovim
+    vim.g.clipboard = vim.g.vscode_clipboard
+    require "user.vscode_keymaps"
+else
 end

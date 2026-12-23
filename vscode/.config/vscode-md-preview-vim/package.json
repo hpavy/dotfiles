@@ -1,0 +1,29 @@
+{
+  "name": "md-preview-vim",
+  "displayName": "Markdown Preview Vim Keys",
+  "description": "Vim scrolling and Vimium-style link hints in the built-in Markdown preview",
+  "version": "0.2.4",
+  "publisher": "hugo-pavy",
+  "license": "UNLICENSED",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished", "onLanguage:markdown"],
+  "contributes": {
+    "commands": [
+      { "command": "mdPreviewVim.openSource", "title": "Markdown: Return to Source at Preview Position" },
+      { "command": "mdPreviewVim.openPreview", "title": "Markdown: Open Preview (focused)" },
+      { "command": "mdPreviewVim.openPreviewToSide", "title": "Markdown: Open Preview to the Side (focused)" }
+    ],
+    "markdown.previewScripts": ["./media/preview.js"],
+    "markdown.previewStyles": ["./media/preview.css"],
+    "keybindings": [
+      { "key": "cmd+shift+v", "command": "mdPreviewVim.openSource", "when": "!terminalFocus && (activeWebviewPanelId == 'markdown.preview' || activeCustomEditorId == 'vscode.markdown.preview.editor')" },
+      { "key": "ctrl+w h", "command": "workbench.action.focusLeftGroup", "when": "activeWebviewPanelId == 'markdown.preview' || activeCustomEditorId == 'vscode.markdown.preview.editor'" },
+      { "key": "ctrl+w l", "command": "workbench.action.focusRightGroup", "when": "activeWebviewPanelId == 'markdown.preview' || activeCustomEditorId == 'vscode.markdown.preview.editor'" },
+      { "key": "ctrl+w k", "command": "workbench.action.focusAboveGroup", "when": "activeWebviewPanelId == 'markdown.preview' || activeCustomEditorId == 'vscode.markdown.preview.editor'" },
+      { "key": "ctrl+w j", "command": "workbench.action.focusBelowGroup", "when": "activeWebviewPanelId == 'markdown.preview' || activeCustomEditorId == 'vscode.markdown.preview.editor'" },
+      { "key": "ctrl+w w", "command": "workbench.action.focusNextGroup", "when": "activeWebviewPanelId == 'markdown.preview' || activeCustomEditorId == 'vscode.markdown.preview.editor'" }
+    ]
+  }
+}
